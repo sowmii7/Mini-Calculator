@@ -26,6 +26,11 @@ Mini-Calculator/
 
 ---
 
+## Graphical User Interface representation
+
+<img width="468" height="605" alt="image" src="https://github.com/user-attachments/assets/939a4a13-e6a4-4178-9f02-04fe920cf253" />
+
+
 ## Requirements
 
 - Python 3.14
